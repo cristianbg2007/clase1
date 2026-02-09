@@ -1,1 +1,7 @@
-hola a todos esta es la activiad en clase que vamos hacer
+hola a todos 
+bienvenidos a la especializacion de desarrollo de dispositivos moviles
+durante este curso vamos aprender cosas nuevas;
+
+todo lo necesario para crear aplicaciones para dispositivos moviles.
+
+exitos a todos!!!
