@@ -1,6 +1,12 @@
-Esta es la preparacion de la calse de git 
+Esta es la preparacion de la clase de git 
 esta clase es para todos los estudiantes de esta espelizacion
 de desarrollo de aplicaiones moviles.
+
+tambien para los estudiantes de prueba:
+Cristian
+Raul 
+Juan 
+Esteban
 
 espero que esta clase les guste a todos y sean juiciosos
 
